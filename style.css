@@ -771,6 +771,70 @@ select {
 }
 
 .menu-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+/* Menu Category Headers */
+.menu-category {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.menu-category.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.menu-category-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid var(--gray-200);
+    position: relative;
+}
+
+.menu-category-header::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 80px;
+    height: 2px;
+    background: var(--red-500);
+    border-radius: 2px;
+}
+
+.menu-category-icon {
+    font-size: 2rem;
+    line-height: 1;
+}
+
+.menu-category-title {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: var(--brown-900);
+    letter-spacing: -0.5px;
+}
+
+.menu-category-count {
+    margin-left: auto;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--gray-500);
+    background: var(--gray-100);
+    padding: 4px 14px;
+    border-radius: 50px;
+    letter-spacing: 0.5px;
+}
+
+.menu-category-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 30px;
@@ -1543,7 +1607,7 @@ select {
 @media (max-width: 1024px) {
     .hero-title { font-size: 3rem; }
     .hero-container { gap: 40px; }
-    .menu-grid { grid-template-columns: repeat(2, 1fr); }
+    .menu-category-grid { grid-template-columns: repeat(2, 1fr); }
     .reviews-grid { grid-template-columns: repeat(2, 1fr); }
     .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px 30px; }
 }
@@ -1677,9 +1741,16 @@ select {
 
     /* Menu */
     .menu-grid {
-        grid-template-columns: 1fr;
         max-width: 420px;
         margin: 0 auto;
+    }
+
+    .menu-category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-category-title {
+        font-size: 1.3rem;
     }
 
     .menu-section,
