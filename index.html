@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger Zing — Gourmet Fast Food</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== PRELOADER ===== -->
+    <div id="preloader">
+        <div class="preloader-burger">
+            <div class="preloader-bun top"></div>
+            <div class="preloader-patty"></div>
+            <div class="preloader-bun bottom"></div>
+        </div>
+        <div class="preloader-bar">
+            <div class="preloader-fill"></div>
+        </div>
+        <p class="preloader-text">Loading flavor...</p>
+    </div>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">🍔</span>
+                <span class="logo-text">Burger <span class="logo-highlight">Zing</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#reviews" class="nav-link">Reviews</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                    </svg>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-tagline">🔥 Flame-Grilled Perfection</span>
+                <h1 class="hero-title">
+                    It's Not Just a<br>
+                    <span class="hero-highlight">Burger</span><br>
+                    It's a <span class="hero-zing">Zing!</span>
+                </h1>
+                <p class="hero-desc">
+                    Juicy, flame-grilled patties with farm-fresh ingredients and our secret 
+                    Zing sauce. Every bite is an explosion of flavor that keeps you coming back for more.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                    <a href="#about" class="btn btn-outline">Our Story</a>
+                </div>
+                <div class="hero-ribbon">
+                    <span>⭐ 4.9 Rating</span>
+                    <span class="dot">•</span>
+                    <span>🔥 10k+ Sold Today</span>
+                    <span class="dot">•</span>
+                    <span>🚀 Free Delivery</span>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image-wrapper">
+                    <img 
+                        src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=600&auto=format&fit=crop" 
+                        alt="Gourmet Burger Zing" 
+                        class="hero-burger-img"
+                        loading="eager"
+                    >
+                    <div class="hero-badge badge-1">100% Beef</div>
+                    <div class="hero-badge badge-2">Fresh Veggies</div>
+                    <div class="hero-badge badge-3">Secret Sauce</div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+                <path d="M0,50 C360,100 1080,0 1440,50 L1440,100 L0,100 Z" fill="#FFFDF9"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ===== STATS COUNTER SECTION ===== -->
+    <section class="stats-section" id="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-icon">😋</span>
+                    <h3 class="stat-number" data-target="50000">0</h3>
+                    <p class="stat-label">Happy Customers</p>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-icon">🥫</span>
+                    <h3 class="stat-number" data-target="50">0</h3>
+                    <p class="stat-label">Secret Sauces</p>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-icon">🏪</span>
+                    <h3 class="stat-number" data-target="12">0</h3>
+                    <p class="stat-label">Outlets</p>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-icon">🏆</span>
+                    <h3 class="stat-number" data-target="15">0</h3>
+                    <p class="stat-label">Awards Won</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MENU SECTION ===== -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-badge">Our Menu</span>
+                <h2 class="section-title">Our Full <span class="highlight">Zing</span> Menu</h2>
+                <p class="section-desc">Burgers, fries, cold drinks, pizza, broast, rolls — everything you crave under one roof!</p>
+            </div>
+            <div class="menu-grid" id="menuGrid">
+                <!-- Menu cards injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-visual fade-in">
+                    <img 
+                        src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=600&auto=format&fit=crop" 
+                        alt="Burger Zing Kitchen" 
+                        class="about-img"
+                        loading="lazy"
+                    >
+                    <div class="about-experience">
+                        <span class="exp-number">5+</span>
+                        <span class="exp-text">Years of<br>Flavor</span>
+                    </div>
+                </div>
+                <div class="about-content fade-in">
+                    <span class="section-badge">Our Story</span>
+                    <h2 class="section-title">Where Every Bite <span class="highlight">Zings</span></h2>
+                    <p class="about-text">
+                        Founded in 2020, Burger Zing started with a simple mission: create the most 
+                        flavorful, mouth-watering burgers using the freshest ingredients and a secret 
+                        blend of spices that give every bite a delightful "zing."
+                    </p>
+                    <p class="about-text">
+                        We believe a great burger can turn any day around. That's why we put love, 
+                        care, and a whole lot of flavor into every order. From our signature Zing 
+                        Sauce to our hand-cut fries, everything is made fresh daily.
+                    </p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <span class="af-icon">🥩</span>
+                            <span>100% Premium Beef</span>
+                        </div>
+                        <div class="about-feature">
+                            <span class="af-icon">🥬</span>
+                            <span>Farm-Fresh Produce</span>
+                        </div>
+                        <div class="about-feature">
+                            <span class="af-icon">🧑‍🍳</span>
+                            <span>Expert Chefs</span>
+                        </div>
+                        <div class="about-feature">
+                            <span class="af-icon">♻️</span>
+                            <span>Eco-Friendly Packaging</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== REVIEWS SECTION ===== -->
+    <section id="reviews" class="reviews-section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-badge">Testimonials</span>
+                <h2 class="section-title">What Our <span class="highlight">Zingers</span> Say</h2>
+                <p class="section-desc">Don't just take our word for it — hear from our happy customers!</p>
+            </div>
+            <div class="reviews-grid" id="reviewsGrid">
+                <!-- Reviews injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA SECTION ===== -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content fade-in">
+                <h2 class="cta-title">Ready to <span class="highlight">Zing</span> Your Taste Buds?</h2>
+                <p class="cta-desc">Order now and get 20% off your first delivery. Taste the zing that everyone's talking about!</p>
+                <a href="#menu" class="btn btn-primary btn-large">Order Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="footer-logo">🍔 Burger <span class="highlight">Zing</span></span>
+                    <p class="footer-desc">Taste the zing in every bite! Gourmet fast food made with passion and premium ingredients.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                        <a href="#" class="social-link" aria-label="Instagram">📸</a>
+                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                        <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-list">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Contact</h4>
+                    <ul class="footer-list">
+                        <li>📍 123 Flavor Street</li>
+                        <li>📞 (555) 123-4567</li>
+                        <li>✉️ hello@burgerzing.com</li>
+                        <li>🕐 10 AM – 11 PM Daily</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Newsletter</h4>
+                    <p class="footer-newsletter-text">Get exclusive deals and new menu alerts!</p>
+                    <form class="footer-form" id="newsletterForm">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Burger Zing. All rights reserved. Made with ❤️ and lots of 🧀.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== CART MODAL ===== -->
+    <div class="cart-overlay" id="cartOverlay">
+        <div class="cart-modal" id="cartModal">
+            <div class="cart-header">
+                <h2 class="cart-title">🛒 Your Order</h2>
+                <button class="cart-close" id="cartClose" aria-label="Close cart">&times;</button>
+            </div>
+            <div class="cart-body" id="cartBody">
+                <div class="cart-empty">
+                    <span class="cart-empty-icon">🍔</span>
+                    <p>Your cart is empty</p>
+                    <p class="cart-empty-sub">Add some delicious burgers!</p>
+                </div>
+            </div>
+            <div class="cart-footer" id="cartFooter" style="display: none;">
+                <div class="cart-total">
+                    <span>Total</span>
+                    <span class="cart-total-price" id="cartTotal">$0.00</span>
+                </div>
+                <button class="btn btn-primary btn-full" id="checkoutBtn">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== TOAST CONTAINER ===== -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
